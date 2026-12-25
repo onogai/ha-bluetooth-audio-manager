@@ -15,9 +15,8 @@ boot: auto
 
 # Permissions (least privilege)
 host_dbus: true
-hassio_api: true
-hassio_role: manager
-homeassistant_api: true
+hassio_api: false
+homeassistant_api: false
 audio: true
 privileged:
   - NET_ADMIN
